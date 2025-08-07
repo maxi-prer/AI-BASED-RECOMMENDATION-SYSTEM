@@ -49,3 +49,7 @@ From Command Line:
 
 mvn clean install
 java -cp target/collab-recommender-1.0.0.jar com.recommender.App
+
+##OUTPUT
+
+<img width="1477" height="766" alt="Image" src="https://github.com/user-attachments/assets/b27dba1f-a2de-4e6e-a64e-1f848bded5fe" />
